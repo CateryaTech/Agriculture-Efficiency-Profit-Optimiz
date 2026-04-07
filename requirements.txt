@@ -1,0 +1,29 @@
+# Requirements.txt
+
+# Core Framework
+streamlit>=1.31.0
+python-dotenv>=1.0.0
+
+# Data Processing
+pandas>=2.1.4
+numpy>=1.26.3
+scipy>=1.12.0
+
+# Visualization
+plotly>=5.18.0
+matplotlib>=3.8.2
+seaborn>=0.13.1
+
+# Statistics & ML (optional, untuk advanced analytics)
+scikit-learn>=1.4.0
+statsmodels>=0.14.1
+
+# File handling
+openpyxl>=3.1.2
+xlsxwriter>=3.1.9
+pypdf2>=3.0.1
+fpdf2>=2.7.7
+
+# Utilities
+python-dateutil>=2.8.2
+pytz>=2023.3
